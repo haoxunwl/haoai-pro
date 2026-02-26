@@ -9,7 +9,7 @@ Open source - Free - Green - Safe - Commercially usable - Reusable - No authoriz
 <img width="800" height="800" alt="微信图片_20260223133508_1_6" src="https://github.com/user-attachments/assets/504eef4b-a0bc-488f-a73a-5d5cfa94108f" />
 
 HaoAI 是一个由浩讯亿通电脑店和浩讯网络开发制作的轻量级语言模型实现项目，基于 Transformer 架构设计，提供可定制和可扩展的语言模型架构。项目采用模块化设计，支持标准 Transformer 结构，并实现了完整的训练流程，包括预训练、监督微调（SFT）和人类反馈强化学习（RLHF）。
-未来该项目发展方向：电商智能客服，企业智能财务机器人，对话问答助手，心理咨询机器人，驾考问答机器人，aiHR智能面试官等...（开发完善后后面都会MIT开源的!）。
+他是haoai的升级版本，未来该项目发展方向：电商智能客服，企业智能财务机器人，对话问答助手，心理咨询机器人，驾考问答机器人，aiHR智能面试官等...（开发完善后后面都会MIT开源的!）。
 后面也会慢慢兼容国产（中国制造MADE IN CHINA）计算卡，但是目前国产设备性价比不是很高，所以并没有兼容除英伟达（NVIDIA）以外的显卡!
 禁止将该模型用于任何非法用途！
 项目二开和智能客服等部署开发需要一定代码基础！
@@ -22,6 +22,7 @@ HaoAI is a lightweight language model implementation project developed by Haoxun
 ![屏幕截图_20-2-2026_121142_localhost](https://github.com/user-attachments/assets/fe70d94b-ef70-4d7f-81c9-a8293a5f3046)
 ![屏幕截图_20-2-2026_131712_localhost](https://github.com/user-attachments/assets/931df66b-52f6-4b8a-b450-8ce3e977d9a1)
 项目采用Transformer架构llm语言模型+神经符号系统+rag知识库混合架构！
+pro版本新增加html网页端！
 做客服、做会计，比 7B/13B 大模型还稳、还便宜、还能上线！
 这两个场景，天生就是为它设计的。
 
